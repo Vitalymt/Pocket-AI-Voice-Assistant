@@ -3,7 +3,7 @@
 > A palm-sized AI assistant that listens, thinks, and speaks.
 > ESP32-S3 + Xiaozhi firmware. 45×30×16mm. Fits in your pocket.
 
-![AI Assistant](5339066244025489832.jpg)
+![AI Assistant](assets/hero-ai-assistant.png)
 
 ---
 
@@ -64,11 +64,10 @@ No custom PCB. No 3D-printed enclosure. All off-the-shelf modules, hand-soldered
 
 | Photo | Description |
 |-------|-------------|
+| ![Hero](assets/hero-ai-assistant.png) | AI-generated hero image — minimalist desk setup |
 | ![Front](5339066244025489832.jpg) | Working device — OLED showing "Listening...", Wi-Fi connected |
 | ![Internals](5339066244025489825.jpg) | All components visible — battery, antenna, speaker, boards |
 | ![In hand](5339447199034712522.jpg) | Scale reference — fits comfortably in a palm |
-
-*AI-generated hero images coming soon.*
 
 ## Tools & Skills
 
